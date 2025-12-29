@@ -58,4 +58,4 @@ zion-taxi-website/
 
 ---
 
-**נבנה ע"י [Gotham Studio Site](https://gothamstudiosite.com)** 🎨
+**נבנה ע"י [Gotham Site Studio](https://gothamsitestudio.com)** 🎨
